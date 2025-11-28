@@ -1,4 +1,4 @@
-# 👋 Hi, I'm **Sujoy Saha**
+# Hi, I'm **Sujoy Saha**
 
 **Software Engineer | Backend-Focused Full-Stack Developer**  
 Building scalable SaaS platforms, automation pipelines, and modern web applications.
@@ -8,15 +8,14 @@ Building scalable SaaS platforms, automation pipelines, and modern web applicati
 
 ---
 
-## 🌐 Socials
+## Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/ssujoy)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/sahasujoy)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/sahasujoy)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sahasujoy.cse@gmail.com)
 
 ---
 
-## 💼 About Me
+## About Me
 - Software Engineer at **Orangetoolz** (SaaS, Microservices, Automation)  
 - Experienced with **Laravel, NestJS, Express.js, React, Vue**  
 - Skilled in **REST/GraphQL APIs, Redis, BullMQ, Docker, CI/CD**  
@@ -25,7 +24,7 @@ Building scalable SaaS platforms, automation pipelines, and modern web applicati
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages:** JavaScript, TypeScript, PHP, SQL, Python  
 **Backend:** Laravel, Express.js, NestJS, GraphQL, Prisma  
@@ -38,14 +37,14 @@ Building scalable SaaS platforms, automation pipelines, and modern web applicati
 
 ---
 
-## 📊 GitHub Stats:
+## GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=sahasujoy&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=sahasujoy&theme=blue_navy&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=sahasujoy&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
 
-## ✍️ Random Dev Quote
+## Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
 
 ---
